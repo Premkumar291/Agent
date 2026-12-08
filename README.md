@@ -47,7 +47,7 @@ Keep `.env` private; do not commit your API key.
 
 The application currently uses these paths, relative to the project directory:
 
-- Resume PDF: `data/Premkumar_P_resume.pdf`
+- Resume PDF: `data/<your_resume_.pdf>  - edit the path in main.py `
 - Job description: `data/job_discribe.txt`
 
 Replace these files with your own documents or update `RESUME_PATH` and `JOB_DESCRIPTION_PATH` in `main.py`. The resume PDF must contain extractable text; scanned or image-only PDFs are not supported. The job description file must be a non-empty UTF-8 text file.
